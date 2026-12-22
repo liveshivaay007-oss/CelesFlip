@@ -1,0 +1,12 @@
+name: CelesFlip
+version: 1.0.0
+main: fun.celestix.coinflip.CelesFlip
+api-version: '1.21'
+depend: [Vault]
+author: Celestix
+
+commands:
+  coinflip:
+    description: Open the Coinflip GUI
+    aliases: [cf]
+    usage: /cf
