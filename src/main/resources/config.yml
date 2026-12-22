@@ -1,0 +1,28 @@
+prefix: "&8[&dCeles&5Flip&8] "
+
+settings:
+  min-amount: 100.0
+  max-amount: 10000000.0
+  presets:
+    - 100
+    - 500
+    - 1000
+    - 5000
+    - 10000
+    - 50000
+  spin-ticks: 24
+  spin-period-ticks: 2
+
+sounds:
+  tick: "BLOCK_NOTE_BLOCK_HAT"
+  win: "ENTITY_PLAYER_LEVELUP"
+  lose: "ENTITY_VILLAGER_NO"
+  create: "ENTITY_EXPERIENCE_ORB_PICKUP"
+
+messages:
+  no-vault: "&cVault economy plugin not found! Disabling plugin."
+  not-enough-money: "&cYou do not have enough balance!"
+  invalid-amount: "&cAmount must be between min-amount and max-amount."
+  created: "&aCoinflip created for &e$%amount%"
+  cancelled: "&eYour coinflip was cancelled and &a$%amount% &ewas refunded."
+  won: "&6&lCOINFLIP! &e%winner% &adefeated &f%loser% &efor &a$%amount% &e(total &6$%total%&e)!"
